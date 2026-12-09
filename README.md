@@ -14,6 +14,9 @@ A personal learning repository for JavaScript fundamentals and Playwright automa
 | `chapter_06_Operator` | Arithmetic, modulo, exponentiation, comparison, logical, ternary, typeof, increment/decrement, and nullish operators |
 | `chapter_07_if_else` | If-else, if-else-if, real-world conditionals, API checks, grading, leap year, and related exercises |
 | `chapter_08_Switch_Statement` | Switch statement examples |
+| `chapter_09_UserInput` | Reading user input with `prompt`, Node `readline`, and `prompt-sync` |
+| `chapter_10_Loops` | `for`, advanced `for`, `while`, `do-while`, and loop exercises |
+| `chapter_11_Arrays` | Creating arrays, accessing and modifying elements, and array basics |
 
 ### `chapter_01_Basics`
 
@@ -118,6 +121,39 @@ A personal learning repository for JavaScript fundamentals and Playwright automa
 | `63_Switch_Groups.js` | Grouping multiple cases that share one block |
 | `64_IQ.js` | Switch exercise |
 | `65_IQ2.js` | Switch with `true` for range-based grading |
+
+### `chapter_09_UserInput`
+
+| File | Topic |
+| --- | --- |
+| `68_User_Input.js` | Even/odd check using `prompt` |
+| `69_Node_readline.js` | Reading input with Node's built-in `readline` module |
+| `70_Promot_sync.js` | Synchronous input using the `prompt-sync` package |
+
+### `chapter_10_Loops`
+
+| File | Topic |
+| --- | --- |
+| `71_For_loops.js` | Printing numbers without a loop, to show why loops help |
+| `72_For_Lopp.js` | Basic `for` loop |
+| `73_For_Loop2.js` | `for` loop with a custom iterator variable |
+| `74_IQ.js` | Loop interview questions and commented-out variations |
+| `75_Advance_For.js` | Advanced `for` loop (preview of arrays) |
+| `76_While.js` | `while` loop examples |
+| `77_Do_While.js` | `while` vs `do-while` behaviour |
+| `78_Do_While.js` | Basic `do-while` loop |
+| `79_IQ.js` | Counting down with a `while` loop |
+| `80_IQ.js` | `do-while` that runs at least once |
+| `81_IQ.js` | Loop control with `continue` |
+| `82_IQ.js` | Loop conditions that never run the body |
+
+### `chapter_11_Arrays`
+
+| File | Topic |
+| --- | --- |
+| `83_Arrays.js` | Empty and populated arrays, length, and indexing |
+| `84_Arrays.js` | Array literals vs the `Array` constructor |
+| `85_Access.js` | Accessing and modifying array elements |
 
 ## Running the Examples
 
